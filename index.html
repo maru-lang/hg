@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introducing Ourselves - Grade 6 ESL</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:linear-gradient(135deg,#e0f2fe,#eef2ff,#f8fafc);
+padding:20px;
+color:#1e293b;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+background:#ffffffee;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+header{
+padding:30px;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+}
+
+header h1{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+header h2{
+font-size:1.2rem;
+color:#fde68a;
+margin-bottom:10px;
+}
+
+.quote{
+font-style:italic;
+font-size:1.05rem;
+margin-bottom:12px;
+}
+
+header p{
+line-height:1.7;
+}
+
+.tabs{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+justify-content:center;
+padding:16px;
+background:#f1f5f9;
+}
+
+.tab-btn{
+border:none;
+padding:12px 16px;
+cursor:pointer;
+border-radius:14px;
+background:#e2e8f0;
+font-weight:bold;
+transition:0.3s;
+}
+
+.tab-btn:hover{
+transform:translateY(-2px);
+}
+
+.tab-btn.active{
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+}
+
+.tab-content{
+display:none;
+padding:24px;
+animation:fade .3s ease;
+}
+
+.tab-content.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(8px);}
+to{opacity:1;transform:none;}
+}
+
+.card{
+background:white;
+border:1px solid #e5e7eb;
+padding:18px;
+border-radius:18px;
+margin-bottom:18px;
+box-shadow:0 8px 18px rgba(0,0,0,0.06);
+}
+
+h2{
+color:#1d4ed8;
+margin-bottom:14px;
+}
+
+h3{
+color:#7c3aed;
+margin-bottom:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:16px;
+}
+
+.word{
+font-weight:bold;
+font-size:1.1rem;
+margin-top:10px;
+}
+
+.arabic-trans{
+color:#059669;
+font-weight:bold;
+direction:rtl;
+margin-left:8px;
+}
+
+ul{
+padding-left:20px;
+margin-top:8px;
+}
+
+li{
+margin:6px 0;
+}
+
+input[type=text],textarea,select{
+width:100%;
+padding:10px;
+border:1px solid #cbd5e1;
+border-radius:12px;
+margin-top:8px;
+font-size:1rem;
+}
+
+textarea{
+min-height:90px;
+resize:vertical;
+}
+
+button.action{
+border:none;
+padding:10px 14px;
+margin-top:10px;
+cursor:pointer;
+border-radius:12px;
+font-weight:bold;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+}
+
+button.secondary{
+background:#0ea5e9;
+}
+
+.result,.example{
+margin-top:10px;
+padding:10px;
+border-radius:10px;
+background:#f8fafc;
+}
+
+.example{
+display:none;
+}
+
+.correct{color:#059669;font-weight:bold;}
+.wrong{color:#dc2626;font-weight:bold;}
+
+.visual-card{
+background:linear-gradient(180deg,#eff6ff,#ffffff);
+border:1px solid #dbeafe;
+padding:16px;
+border-radius:18px;
+margin-bottom:18px;
+}
+
+svg{
+display:block;
+margin:auto;
+width:100%;
+max-width:300px;
+height:auto;
+}
+
+.clue{
+color:#7c3aed;
+font-weight:bold;
+}
+
+@media(max-width:700px){
+header h1{font-size:1.5rem;}
+.tab-btn{font-size:0.85rem;padding:10px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Introducing Ourselves - Grade 6 ESL</h1>
+<h2>تقديم النفس بسهولة وثقة</h2>
+<div class="quote">"كل كلمة تقولها اليوم تقرّبك من طلاقتك غداً."</div>
+<p>
+Built with the <strong>80/20 Rule</strong>: focus on the most useful words first.<br>
+Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak → Write
+</p>
+</header>
+
+<div class="tabs">
+<button type="button" class="tab-btn active" onclick="openTab(0)">1 Vocabulary</button>
+<button type="button" class="tab-btn" onclick="openTab(1)">2 Expressions</button>
+<button type="button" class="tab-btn" onclick="openTab(2)">3 Dialogues</button>
+<button type="button" class="tab-btn" onclick="openTab(3)">4 Mistakes</button>
+<button type="button" class="tab-btn" onclick="openTab(4)">5 Exercises</button>
+<button type="button" class="tab-btn" onclick="openTab(5)">6 Speaking</button>
+</div>
+
+<!-- TAB 1 -->
+<section class="tab-content active">
+<h2>Vocabulary</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Basic Identity</h3>
+
+<div class="word">Name <span class="arabic-trans">(الاسم)</span></div>
+<p>The word people call you.</p>
+<ul>
+<li>My name is Ali.</li>
+<li>What is your name?</li>
+<li>Her name is Sara.</li>
+</ul>
+
+<div class="word">Age <span class="arabic-trans">(العمر)</span></div>
+<p>How old someone is.</p>
+<ul>
+<li>I am eleven years old.</li>
+<li>What is your age?</li>
+<li>His age is twelve.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>School</h3>
+
+<div class="word">Student <span class="arabic-trans">(تلميذ)</span></div>
+<p>A person who studies.</p>
+<ul>
+<li>I am a student.</li>
+<li>She is a good student.</li>
+<li>We are students.</li>
+</ul>
+
+<div class="word">Grade <span class="arabic-trans">(المستوى الدراسي)</span></div>
+<p>Your school level.</p>
+<ul>
+<li>I am in grade 6.</li>
+<li>My brother is in grade 5.</li>
+<li>We are in the same grade.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Interests</h3>
+
+<div class="word">Hobby <span class="arabic-trans">(هواية)</span></div>
+<p>An activity you enjoy.</p>
+<ul>
+<li>My hobby is football.</li>
+<li>Reading is her hobby.</li>
+<li>I have many hobbies.</li>
+</ul>
+
+<div class="word">Favorite <span class="arabic-trans">(المفضل)</span></div>
+<p>The thing you like most.</p>
+<ul>
+<li>Blue is my favorite color.</li>
+<li>Pizza is his favorite food.</li>
+<li>What is your favorite sport?</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- TAB 2 -->
+<section class="tab-content">
+<h2>Expressions</h2>
+
+<div class="card">Hello, my name is... <span class="arabic-trans">(مرحبا، اسمي...)</span></div>
+<div class="card">Nice to meet you. <span class="arabic-trans">(سعيد بلقائك)</span></div>
+<div class="card">How old are you? <span class="arabic-trans">(كم عمرك؟)</span></div>
+<div class="card">I am from... <span class="arabic-trans">(أنا من...)</span></div>
+<div class="card">I like... <span class="arabic-trans">(أنا أحب...)</span></div>
+<div class="card">What is your favorite...? <span class="arabic-trans">(ما هو المفضل لديك؟)</span></div>
+<div class="card">I am in grade 6. <span class="arabic-trans">(أنا في السادس)</span></div>
+<div class="card">See you later. <span class="arabic-trans">(أراك لاحقاً)</span></div>
+</section>
+
+<!-- TAB 3 -->
+<section class="tab-content">
+<h2>Dialogues</h2>
+
+<div class="card">
+<strong>Ali:</strong> Hello, my name is Ali.<br>
+<strong>Sara:</strong> Hi, I am Sara.<br>
+<strong>Ali:</strong> Nice to meet you.<br>
+<strong>Sara:</strong> Nice to meet you too.<br>
+<strong>Ali:</strong> How old are you?<br>
+<strong>Sara:</strong> I am eleven.
+</div>
+
+<div class="card">
+<strong>Omar:</strong> Where are you from?<br>
+<strong>Yara:</strong> I am from Fes.<br>
+<strong>Omar:</strong> Great!<br>
+<strong>Yara:</strong> Thank you.<br>
+<strong>Omar:</strong> Nice city.<br>
+<strong>Yara:</strong> Yes, it is.
+</div>
+</section>
+
+<!-- TAB 4 -->
+<section class="tab-content">
+<h2>Common Mistakes</h2>
+
+<div class="card"><strike>My name Ali.</strike><br>Right: My name is Ali.</div>
+<div class="card"><strike>How old you are?</strike><br>Right: How old are you?</div>
+<div class="card"><strike>I likes football.</strike><br>Right: I like football.</div>
+<div class="card"><strike>I from Morocco.</strike><br>Right: I am from Morocco.</div>
+<div class="card"><strike>I am grade 6.</strike><br>Right: I am in grade 6.</div>
+
+</section>
+
+<!-- TAB 5 -->
+<section class="tab-content">
+<h2>Exercises</h2>
+
+<div class="card">
+<p>1. My _____ is Adam. <span class="clue">(n)</span></p>
+<input type="text" id="a1">
+
+<p>2. I am _____ Morocco. <span class="clue">(f)</span></p>
+<input type="text" id="a2">
+
+<p>3. I _____ football. <span class="clue">(l)</span></p>
+<input type="text" id="a3">
+
+<button type="button" class="action" onclick="check1()">Check</button>
+<button type="button" class="action secondary" onclick="toggle('ans1')">Show/Hide Corrections</button>
+
+<div id="res1" class="result"></div>
+<div id="ans1" class="example">Answers: name, from, like</div>
+</div>
+
+<div class="card">
+<p>Name =
+<select id="m1">
+<option value="">Choose</option>
+<option value="1">What people call you</option>
+<option value="0">A bag</option>
+</select></p>
+
+<p>Grade =
+<select id="m2">
+<option value="">Choose</option>
+<option value="1">School level</option>
+<option value="0">Fruit</option>
+</select></p>
+
+<button type="button" class="action" onclick="check2()">Check</button>
+<div id="res2" class="result"></div>
+</div>
+
+</section>
+
+<!-- TAB 6 -->
+<section class="tab-content">
+<h2>Image Practice & Questions</h2>
+
+<div class="visual-card">
+<svg viewBox="0 0 220 180">
+<circle cx="110" cy="45" r="22" fill="#fde68a"/>
+<rect x="90" y="68" width="40" height="55" fill="#60a5fa"/>
+</svg>
+<p>What do you see? <span class="clue">I see...</span></p>
+<input type="text">
+<button type="button" class="action secondary" onclick="toggle('e1')">Show Example</button>
+<div id="e1" class="example">I see a boy saying hello.</div>
+</div>
+
+<div class="card">
+1. What is your name?
+<textarea></textarea>
+<button type="button" class="action secondary" onclick="toggle('q1')">Show Example</button>
+<div id="q1" class="example">My name is Youssef.</div>
+</div>
+
+<div class="card">
+2. What is your hobby?
+<textarea></textarea>
+<button type="button" class="action secondary" onclick="toggle('q2')">Show Example</button>
+<div id="q2" class="example">My hobby is football.</div>
+</div>
+
+</section>
+
+</div>
+
+<script>
+function openTab(i){
+let tabs=document.querySelectorAll(".tab-content");
+let btns=document.querySelectorAll(".tab-btn");
+
+tabs.forEach(tab=>tab.classList.remove("active"));
+btns.forEach(btn=>btn.classList.remove("active"));
+
+tabs[i].classList.add("active");
+btns[i].classList.add("active");
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function clean(v){
+return v.trim().toLowerCase();
+}
+
+function check1(){
+let score=0;
+if(clean(document.getElementById("a1").value)=="name")score++;
+if(clean(document.getElementById("a2").value)=="from")score++;
+if(clean(document.getElementById("a3").value)=="like")score++;
+
+document.getElementById("res1").innerHTML="Score: "+score+"/3";
+}
+
+function check2(){
+let score=0;
+if(document.getElementById("m1").value=="1")score++;
+if(document.getElementById("m2").value=="1")score++;
+
+document.getElementById("res2").innerHTML="Score: "+score+"/2";
+}
+
+function toggle(id){
+let el=document.getElementById(id);
+el.style.display=(el.style.display=="block")?"none":"block";
+}
+</script>
+
+</body>
+</html>
