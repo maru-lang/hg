@@ -2,60 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Introducing Ourselves - Grade 6 ESL</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
 font-family:Arial,Helvetica,sans-serif;
 background:linear-gradient(135deg,#e0f2fe,#eef2ff,#f8fafc);
 padding:20px;
 color:#1e293b;
 }
-
 .container{
-max-width:1200px;
+max-width:1250px;
 margin:auto;
-background:#ffffffee;
-border-radius:22px;
+background:#ffffffef;
+border-radius:24px;
 overflow:hidden;
-box-shadow:0 15px 35px rgba(0,0,0,0.12);
+box-shadow:0 18px 40px rgba(0,0,0,.12);
 }
-
 header{
-padding:30px;
+padding:32px;
 text-align:center;
 background:linear-gradient(135deg,#2563eb,#7c3aed);
-color:white;
+color:#fff;
 }
-
-header h1{
-font-size:2rem;
-margin-bottom:10px;
-}
-
-header h2{
-font-size:1.2rem;
-color:#fde68a;
-margin-bottom:10px;
-}
-
+header h1{font-size:2rem;margin-bottom:10px}
+header h2{font-size:1.2rem;color:#fde68a;margin-bottom:10px}
 .quote{
 font-style:italic;
 font-size:1.05rem;
-margin-bottom:12px;
+background:rgba(255,255,255,.14);
+display:inline-block;
+padding:10px 18px;
+border-radius:30px;
 }
-
-header p{
-line-height:1.7;
-}
-
 .tabs{
 display:flex;
 flex-wrap:wrap;
@@ -64,88 +45,64 @@ justify-content:center;
 padding:16px;
 background:#f1f5f9;
 }
-
 .tab-btn{
 border:none;
 padding:12px 16px;
-cursor:pointer;
 border-radius:14px;
+cursor:pointer;
+font-weight:700;
 background:#e2e8f0;
-font-weight:bold;
-transition:0.3s;
+transition:.25s;
 }
-
-.tab-btn:hover{
-transform:translateY(-2px);
-}
-
+.tab-btn:hover{transform:translateY(-2px)}
 .tab-btn.active{
 background:linear-gradient(135deg,#2563eb,#7c3aed);
-color:white;
+color:#fff;
 }
-
 .tab-content{
 display:none;
 padding:24px;
 animation:fade .3s ease;
 }
-
-.tab-content.active{
-display:block;
-}
-
+.tab-content.active{display:block}
 @keyframes fade{
-from{opacity:0;transform:translateY(8px);}
-to{opacity:1;transform:none;}
+from{opacity:0;transform:translateY(8px)}
+to{opacity:1;transform:none}
 }
-
-.card{
-background:white;
-border:1px solid #e5e7eb;
-padding:18px;
-border-radius:18px;
-margin-bottom:18px;
-box-shadow:0 8px 18px rgba(0,0,0,0.06);
-}
-
 h2{
 color:#1d4ed8;
-margin-bottom:14px;
+margin-bottom:16px;
 }
-
 h3{
 color:#7c3aed;
-margin-bottom:10px;
+margin-bottom:12px;
 }
-
+.card{
+background:#fff;
+border:1px solid #e5e7eb;
+border-radius:18px;
+padding:18px;
+margin-bottom:18px;
+box-shadow:0 8px 18px rgba(0,0,0,.06);
+}
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:16px;
 }
-
 .word{
-font-weight:bold;
+font-weight:700;
 font-size:1.1rem;
 margin-top:10px;
 }
-
 .arabic-trans{
 color:#059669;
-font-weight:bold;
-direction:rtl;
+font-weight:700;
 margin-left:8px;
+direction:rtl;
 }
-
-ul{
-padding-left:20px;
-margin-top:8px;
-}
-
-li{
-margin:6px 0;
-}
-
+ul{padding-left:20px;margin-top:8px}
+li{margin:6px 0}
 input[type=text],textarea,select{
 width:100%;
 padding:10px;
@@ -154,49 +111,41 @@ border-radius:12px;
 margin-top:8px;
 font-size:1rem;
 }
-
 textarea{
-min-height:90px;
+min-height:95px;
 resize:vertical;
 }
-
 button.action{
 border:none;
 padding:10px 14px;
-margin-top:10px;
-cursor:pointer;
 border-radius:12px;
-font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+font-weight:700;
+color:#fff;
 background:linear-gradient(135deg,#2563eb,#7c3aed);
-color:white;
 }
-
-button.secondary{
-background:#0ea5e9;
-}
-
+button.secondary{background:#0ea5e9}
 .result,.example{
 margin-top:10px;
 padding:10px;
-border-radius:10px;
+border-radius:12px;
 background:#f8fafc;
 }
-
-.example{
-display:none;
+.example{display:none}
+.correct{color:#059669;font-weight:700}
+.wrong{color:#dc2626;font-weight:700}
+.clue{
+color:#7c3aed;
+font-weight:700;
 }
-
-.correct{color:#059669;font-weight:bold;}
-.wrong{color:#dc2626;font-weight:bold;}
-
 .visual-card{
-background:linear-gradient(180deg,#eff6ff,#ffffff);
 border:1px solid #dbeafe;
-padding:16px;
 border-radius:18px;
+padding:16px;
 margin-bottom:18px;
+background:linear-gradient(180deg,#eff6ff,#ffffff);
 }
-
 svg{
 display:block;
 margin:auto;
@@ -204,31 +153,20 @@ width:100%;
 max-width:300px;
 height:auto;
 }
-
-.clue{
-color:#7c3aed;
-font-weight:bold;
-}
-
 @media(max-width:700px){
-header h1{font-size:1.5rem;}
-.tab-btn{font-size:0.85rem;padding:10px;}
+header h1{font-size:1.5rem}
+.tab-btn{font-size:.85rem;padding:10px}
 }
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
 <header>
 <h1>Introducing Ourselves - Grade 6 ESL</h1>
 <h2>تقديم النفس بسهولة وثقة</h2>
-<div class="quote">"كل كلمة تقولها اليوم تقرّبك من طلاقتك غداً."</div>
-<p>
-Built with the <strong>80/20 Rule</strong>: focus on the most useful words first.<br>
-Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak → Write
-</p>
+<div class="quote">"كل كلمة تقولها اليوم تقرّبك من نجاحك غداً."</div>
 </header>
 
 <div class="tabs">
@@ -247,22 +185,27 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 <div class="grid">
 
 <div class="card">
-<h3>Basic Identity</h3>
+<h3>Identity</h3>
 
 <div class="word">Name <span class="arabic-trans">(الاسم)</span></div>
-<p>The word people call you.</p>
 <ul>
-<li>My name is Ali.</li>
+<li>My name is Adam.</li>
 <li>What is your name?</li>
 <li>Her name is Sara.</li>
 </ul>
 
 <div class="word">Age <span class="arabic-trans">(العمر)</span></div>
-<p>How old someone is.</p>
 <ul>
-<li>I am eleven years old.</li>
-<li>What is your age?</li>
-<li>His age is twelve.</li>
+<li>I am eleven.</li>
+<li>How old are you?</li>
+<li>He is twelve.</li>
+</ul>
+
+<div class="word">Country <span class="arabic-trans">(البلد)</span></div>
+<ul>
+<li>My country is Morocco.</li>
+<li>What country are you from?</li>
+<li>Spain is a country.</li>
 </ul>
 </div>
 
@@ -270,19 +213,24 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 <h3>School</h3>
 
 <div class="word">Student <span class="arabic-trans">(تلميذ)</span></div>
-<p>A person who studies.</p>
 <ul>
 <li>I am a student.</li>
-<li>She is a good student.</li>
-<li>We are students.</li>
+<li>She is smart student.</li>
+<li>Students are happy.</li>
 </ul>
 
 <div class="word">Grade <span class="arabic-trans">(المستوى الدراسي)</span></div>
-<p>Your school level.</p>
 <ul>
 <li>I am in grade 6.</li>
-<li>My brother is in grade 5.</li>
-<li>We are in the same grade.</li>
+<li>He is in grade 5.</li>
+<li>We are same grade.</li>
+</ul>
+
+<div class="word">Teacher <span class="arabic-trans">(الأستاذ)</span></div>
+<ul>
+<li>My teacher is kind.</li>
+<li>Hello teacher.</li>
+<li>The teacher smiles.</li>
 </ul>
 </div>
 
@@ -290,19 +238,24 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 <h3>Interests</h3>
 
 <div class="word">Hobby <span class="arabic-trans">(هواية)</span></div>
-<p>An activity you enjoy.</p>
 <ul>
-<li>My hobby is football.</li>
-<li>Reading is her hobby.</li>
-<li>I have many hobbies.</li>
+<li>My hobby is reading.</li>
+<li>Football is his hobby.</li>
+<li>I love my hobby.</li>
 </ul>
 
 <div class="word">Favorite <span class="arabic-trans">(المفضل)</span></div>
-<p>The thing you like most.</p>
 <ul>
 <li>Blue is my favorite color.</li>
-<li>Pizza is his favorite food.</li>
-<li>What is your favorite sport?</li>
+<li>Pizza is favorite food.</li>
+<li>What is your favorite game?</li>
+</ul>
+
+<div class="word">Friend <span class="arabic-trans">(صديق)</span></div>
+<ul>
+<li>Ali is my friend.</li>
+<li>My friend is funny.</li>
+<li>We are friends.</li>
 </ul>
 </div>
 
@@ -317,9 +270,9 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 <div class="card">Nice to meet you. <span class="arabic-trans">(سعيد بلقائك)</span></div>
 <div class="card">How old are you? <span class="arabic-trans">(كم عمرك؟)</span></div>
 <div class="card">I am from... <span class="arabic-trans">(أنا من...)</span></div>
-<div class="card">I like... <span class="arabic-trans">(أنا أحب...)</span></div>
+<div class="card">I am in grade 6. <span class="arabic-trans">(أنا في المستوى السادس)</span></div>
+<div class="card">My hobby is... <span class="arabic-trans">(هوايتي هي...)</span></div>
 <div class="card">What is your favorite...? <span class="arabic-trans">(ما هو المفضل لديك؟)</span></div>
-<div class="card">I am in grade 6. <span class="arabic-trans">(أنا في السادس)</span></div>
 <div class="card">See you later. <span class="arabic-trans">(أراك لاحقاً)</span></div>
 </section>
 
@@ -338,11 +291,29 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 
 <div class="card">
 <strong>Omar:</strong> Where are you from?<br>
-<strong>Yara:</strong> I am from Fes.<br>
-<strong>Omar:</strong> Great!<br>
+<strong>Lina:</strong> I am from Fes.<br>
+<strong>Omar:</strong> Great city!<br>
+<strong>Lina:</strong> Thank you.<br>
+<strong>Omar:</strong> Nice to meet you.<br>
+<strong>Lina:</strong> Nice to meet you too.
+</div>
+
+<div class="card">
+<strong>Yara:</strong> What is your hobby?<br>
+<strong>Noah:</strong> My hobby is football.<br>
+<strong>Yara:</strong> Nice! I like drawing.<br>
+<strong>Noah:</strong> Great hobby.<br>
 <strong>Yara:</strong> Thank you.<br>
-<strong>Omar:</strong> Nice city.<br>
-<strong>Yara:</strong> Yes, it is.
+<strong>Noah:</strong> You are welcome.
+</div>
+
+<div class="card">
+<strong>Teacher:</strong> What grade are you in?<br>
+<strong>Adam:</strong> I am in grade 6.<br>
+<strong>Teacher:</strong> Excellent.<br>
+<strong>Adam:</strong> Thank you teacher.<br>
+<strong>Teacher:</strong> Welcome to class.<br>
+<strong>Adam:</strong> I am happy.
 </div>
 </section>
 
@@ -351,82 +322,158 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 <h2>Common Mistakes</h2>
 
 <div class="card"><strike>My name Ali.</strike><br>Right: My name is Ali.</div>
+<div class="card"><strike>I from Morocco.</strike><br>Right: I am from Morocco.</div>
 <div class="card"><strike>How old you are?</strike><br>Right: How old are you?</div>
 <div class="card"><strike>I likes football.</strike><br>Right: I like football.</div>
-<div class="card"><strike>I from Morocco.</strike><br>Right: I am from Morocco.</div>
 <div class="card"><strike>I am grade 6.</strike><br>Right: I am in grade 6.</div>
 
 </section>
 
 <!-- TAB 5 -->
 <section class="tab-content">
-<h2>Exercises</h2>
+<h2>Interactive Exercises</h2>
 
 <div class="card">
-<p>1. My _____ is Adam. <span class="clue">(n)</span></p>
-<input type="text" id="a1">
+<h3>Exercise 1 Fill in the blanks</h3>
+
+<p>1. My _____ is Ali. <span class="clue">(n)</span></p>
+<input type="text" id="f1">
 
 <p>2. I am _____ Morocco. <span class="clue">(f)</span></p>
-<input type="text" id="a2">
+<input type="text" id="f2">
 
-<p>3. I _____ football. <span class="clue">(l)</span></p>
-<input type="text" id="a3">
+<p>3. I am in _____ 6. <span class="clue">(g)</span></p>
+<input type="text" id="f3">
 
-<button type="button" class="action" onclick="check1()">Check</button>
-<button type="button" class="action secondary" onclick="toggle('ans1')">Show/Hide Corrections</button>
+<p>4. My _____ is reading. <span class="clue">(h)</span></p>
+<input type="text" id="f4">
+
+<p>5. Blue is my _____ color. <span class="clue">(f)</span></p>
+<input type="text" id="f5">
+
+<button type="button" class="action" onclick="checkFill()">Check</button>
+<button type="button" class="action secondary" onclick="toggle('ans1')">Show Answers</button>
 
 <div id="res1" class="result"></div>
-<div id="ans1" class="example">Answers: name, from, like</div>
+<div id="ans1" class="example">name / from / grade / hobby / favorite</div>
 </div>
 
 <div class="card">
+<h3>Exercise 2 Matching</h3>
+
 <p>Name =
 <select id="m1">
 <option value="">Choose</option>
 <option value="1">What people call you</option>
-<option value="0">A bag</option>
+<option value="0">A food</option>
 </select></p>
 
-<p>Grade =
+<p>Teacher =
 <select id="m2">
 <option value="">Choose</option>
-<option value="1">School level</option>
-<option value="0">Fruit</option>
+<option value="1">Person who teaches</option>
+<option value="0">A hobby</option>
 </select></p>
 
-<button type="button" class="action" onclick="check2()">Check</button>
+<p>Friend =
+<select id="m3">
+<option value="">Choose</option>
+<option value="1">A person you like</option>
+<option value="0">A country</option>
+</select></p>
+
+<button type="button" class="action" onclick="checkMatch()">Check</button>
 <div id="res2" class="result"></div>
+</div>
+
+<div class="card">
+<h3>Exercise 3 Paragraph</h3>
+
+<p>Hello! My <input type="text" id="p1"> <span class="clue">(n)</span> is Sara. I am <input type="text" id="p2"> <span class="clue">(f)</span> Morocco.</p>
+
+<p>I am in <input type="text" id="p3"> <span class="clue">(g)</span> 6. My <input type="text" id="p4"> <span class="clue">(h)</span> is drawing.</p>
+
+<button type="button" class="action" onclick="checkPara()">Check</button>
+<button type="button" class="action secondary" onclick="toggle('ans3')">Show Answers</button>
+
+<div id="res3" class="result"></div>
+<div id="ans3" class="example">name / from / grade / hobby</div>
 </div>
 
 </section>
 
 <!-- TAB 6 -->
 <section class="tab-content">
-<h2>Image Practice & Questions</h2>
+<h2>Image Practice & Open Questions</h2>
 
 <div class="visual-card">
 <svg viewBox="0 0 220 180">
 <circle cx="110" cy="45" r="22" fill="#fde68a"/>
-<rect x="90" y="68" width="40" height="55" fill="#60a5fa"/>
+<rect x="90" y="70" width="40" height="55" fill="#60a5fa"/>
 </svg>
-<p>What do you see? <span class="clue">I see...</span></p>
+<p>What do you see? <span class="clue">I see a...</span></p>
 <input type="text">
-<button type="button" class="action secondary" onclick="toggle('e1')">Show Example</button>
-<div id="e1" class="example">I see a boy saying hello.</div>
+<button type="button" class="action secondary" onclick="toggle('img1')">Show Example</button>
+<div id="img1" class="example">I see a boy introducing himself.</div>
+</div>
+
+<div class="visual-card">
+<svg viewBox="0 0 220 180">
+<circle cx="70" cy="55" r="18" fill="#fde68a"/>
+<circle cx="145" cy="55" r="18" fill="#fde68a"/>
+<rect x="55" y="75" width="30" height="45" fill="#93c5fd"/>
+<rect x="130" y="75" width="30" height="45" fill="#fca5a5"/>
+</svg>
+<p>Describe the picture. <span class="clue">I see two...</span></p>
+<input type="text">
+<button type="button" class="action secondary" onclick="toggle('img2')">Show Example</button>
+<div id="img2" class="example">I see two friends talking.</div>
+</div>
+
+<div class="visual-card">
+<svg viewBox="0 0 220 180">
+<rect x="55" y="70" width="110" height="70" fill="#cbd5e1"/>
+<rect x="80" y="40" width="60" height="30" fill="#93c5fd"/>
+</svg>
+<p>Describe it. <span class="clue">This is a...</span></p>
+<input type="text">
+<button type="button" class="action secondary" onclick="toggle('img3')">Show Example</button>
+<div id="img3" class="example">This is a school building.</div>
 </div>
 
 <div class="card">
-1. What is your name?
+1. What is your name and age?
 <textarea></textarea>
 <button type="button" class="action secondary" onclick="toggle('q1')">Show Example</button>
-<div id="q1" class="example">My name is Youssef.</div>
+<div id="q1" class="example">My name is Omar. I am eleven years old.</div>
 </div>
 
 <div class="card">
-2. What is your hobby?
+2. Where are you from?
 <textarea></textarea>
 <button type="button" class="action secondary" onclick="toggle('q2')">Show Example</button>
-<div id="q2" class="example">My hobby is football.</div>
+<div id="q2" class="example">I am from Morocco. I live in Fes.</div>
+</div>
+
+<div class="card">
+3. What is your favorite hobby?
+<textarea></textarea>
+<button type="button" class="action secondary" onclick="toggle('q3')">Show Example</button>
+<div id="q3" class="example">My favorite hobby is football.</div>
+</div>
+
+<div class="card">
+4. Describe your best friend.
+<textarea></textarea>
+<button type="button" class="action secondary" onclick="toggle('q4')">Show Example</button>
+<div id="q4" class="example">My best friend is kind and funny.</div>
+</div>
+
+<div class="card">
+5. Why is English important?
+<textarea></textarea>
+<button type="button" class="action secondary" onclick="toggle('q5')">Show Example</button>
+<div id="q5" class="example">English helps me speak with many people.</div>
 </div>
 
 </section>
@@ -437,34 +484,40 @@ Uses the <strong>Input / Output Method</strong>: Learn → Practice → Speak �
 function openTab(i){
 let tabs=document.querySelectorAll(".tab-content");
 let btns=document.querySelectorAll(".tab-btn");
-
-tabs.forEach(tab=>tab.classList.remove("active"));
-btns.forEach(btn=>btn.classList.remove("active"));
-
+tabs.forEach(t=>t.classList.remove("active"));
+btns.forEach(b=>b.classList.remove("active"));
 tabs[i].classList.add("active");
 btns[i].classList.add("active");
 window.scrollTo({top:0,behavior:"smooth"});
 }
 
-function clean(v){
-return v.trim().toLowerCase();
-}
+function clean(v){return v.trim().toLowerCase();}
 
-function check1(){
+function checkFill(){
 let score=0;
-if(clean(document.getElementById("a1").value)=="name")score++;
-if(clean(document.getElementById("a2").value)=="from")score++;
-if(clean(document.getElementById("a3").value)=="like")score++;
-
-document.getElementById("res1").innerHTML="Score: "+score+"/3";
+if(clean(document.getElementById("f1").value)=="name")score++;
+if(clean(document.getElementById("f2").value)=="from")score++;
+if(clean(document.getElementById("f3").value)=="grade")score++;
+if(clean(document.getElementById("f4").value)=="hobby")score++;
+if(clean(document.getElementById("f5").value)=="favorite")score++;
+document.getElementById("res1").innerHTML="Score: "+score+"/5";
 }
 
-function check2(){
+function checkMatch(){
 let score=0;
 if(document.getElementById("m1").value=="1")score++;
 if(document.getElementById("m2").value=="1")score++;
+if(document.getElementById("m3").value=="1")score++;
+document.getElementById("res2").innerHTML="Score: "+score+"/3";
+}
 
-document.getElementById("res2").innerHTML="Score: "+score+"/2";
+function checkPara(){
+let score=0;
+if(clean(document.getElementById("p1").value)=="name")score++;
+if(clean(document.getElementById("p2").value)=="from")score++;
+if(clean(document.getElementById("p3").value)=="grade")score++;
+if(clean(document.getElementById("p4").value)=="hobby")score++;
+document.getElementById("res3").innerHTML="Score: "+score+"/4";
 }
 
 function toggle(id){
